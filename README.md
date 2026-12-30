@@ -1,9 +1,9 @@
 <div align="center">
 
-<a href="https://portfolio-repo-khaki.vercel.app"><img src="assets/banner.svg" width="100%" alt="I build AI-powered products and payment systems that stay correct when things go wrong. Software Engineer and AI Engineer, open to remote, part-time and freelance work. 21 projects built, 9 live apps, 800+ students led, 15 events hosted." /></a>
+<a href="https://blessings-chongo-dev.pages.dev"><img src="assets/banner.svg" width="100%" alt="I build AI-powered products and payment systems that stay correct when things go wrong. Software Engineer and AI Engineer, open to remote, part-time and freelance work. 21 projects built, 9 live apps, 800+ students led, 15 events hosted." /></a>
 
-<a href="https://portfolio-repo-khaki.vercel.app"><img src="assets/btn-portfolio.png" height="44" alt="Portfolio" /></a>&nbsp;
-<a href="https://portfolio-repo-khaki.vercel.app/Blessings_Chongo_Resume.pdf"><img src="assets/btn-resume.png" height="44" alt="Resume" /></a>&nbsp;
+<a href="https://blessings-chongo-dev.pages.dev"><img src="assets/btn-portfolio.png" height="44" alt="Portfolio" /></a>&nbsp;
+<a href="https://blessings-chongo-dev.pages.dev/Blessings_Chongo_Resume.pdf"><img src="assets/btn-resume.png" height="44" alt="Resume" /></a>&nbsp;
 <a href="https://linkedin.com/in/blessingsblessedchongo"><img src="assets/btn-linkedin.png" height="44" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:blessingsblessedchongo@gmail.com"><img src="assets/btn-email.png" height="44" alt="Email" /></a>
 
